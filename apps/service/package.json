@@ -17,6 +17,6 @@
     "@oneorigin/templates": "0.0.2"
   },
   "devDependencies": {
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }
